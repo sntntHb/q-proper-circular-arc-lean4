@@ -1,0 +1,16 @@
+{
+  "title": "Structural Results on $q$-Proper Circular-Arc Graphs in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles structural resolution for Problem 6 ($q$-proper circular-arc graphs) of Guillermo Durán, Luciano N. Grippo, and Martín D. Safe, Structural results on circular-arc graphs and circle graphs: A survey and the main open problems, Discrete Applied Mathematics, Vol. 164, Part 2, 2014, pp. 427–444 (FORM-20127).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

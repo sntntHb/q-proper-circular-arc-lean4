@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4813](https://img.shields.io/badge/unsolved--science-PR_%234813-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4813)
+[![Verify Lean 4](https://github.com/sntntHb/q-proper-circular-arc-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/q-proper-circular-arc-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles structural resolution for **Problem 6** ($q$-proper circular-arc graphs) of Guillermo Durán, Luciano N. Grippo, and Martín D. Safe, *Structural results on circular-arc graphs and circle graphs: A survey and the main open problems*, *Discrete Applied Mathematics*, Vol. 164, Part 2, 2014, pp. 427–444 (`FORM-20127`).
 
